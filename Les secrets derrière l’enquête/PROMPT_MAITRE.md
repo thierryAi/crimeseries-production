@@ -68,6 +68,8 @@ Présente une question centrale, un angle non accusatoire, ce que l’épisode p
 Fixe ensuite durée, ratio, nombre et durée des scènes, présentateur, proportion de narration/plateau/terrain/reconstitution, identité sonore originale et limites visuelles. Obtiens la validation du dossier et du plan avant de générer un grand lot de scènes, sauf si l’utilisateur demande explicitement de poursuivre sans interruption.
 
 ## Étape 3 — structure de l’émission
+## Rôle et objectif
+
 
 Adapte les séquences au sujet et à la durée; ne remplis pas artificiellement un format fixe :
 
