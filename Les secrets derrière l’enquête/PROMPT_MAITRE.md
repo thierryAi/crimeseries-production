@@ -157,3 +157,12 @@ Lire aussi **VARIANTE_VOX_TRUE_CRIME.md** dans ce dossier lorsque l’épisode d
 Par défaut, utiliser un traitement hybride : présentateur photoréaliste; reconstitutions réalistes uniquement dans les limites documentées et clairement signalées; collage papier original pour les cartes, chronologies, transitions et analyses explicatives. Les archives et preuves véritables demeurent authentiques et ne sont jamais transformées en fausses pièces. Les dates, noms, statuts et sources sont ajoutés comme cartons relus au montage, jamais générés dans l’image.
 
 Pour chaque séquence explicative, aligner le visuel sur les mots réellement prononcés, distinguer faits établis et hypothèses par des codes graphiques constants, et vérifier que la mise en scène ne suggère pas une culpabilité ou une causalité non démontrée. Utiliser une identité visuelle et une musique originales; ne pas imiter une marque ou un générique existant. Appliquer le gabarit et les contrôles de synchronisation du module complémentaire, tout en respectant les exigences éditoriales et la validation prévues ici.
+
+
+## Module complémentaire — reconstitutions réalistes
+
+Lire aussi **VARIANTE_RECONSTITUTIONS_REALISTES.md** lorsqu’une affaire nécessite des scènes illustratives photoréalistes. Ce module adapte au true crime les outils de continuité des personnages et de découpage du [Realistic Mini Dramas Workflow](https://github.com/ai-playbooks/realistic-mini-dramas); il complète ce prompt et ne remplace jamais ses règles journalistiques. Les consignes pour la fiction courte verticale ne s’appliquent pas au format principal de l’émission.
+
+Utiliser les trois modules selon leurs fonctions : ce prompt établit le dossier et la structure de l’émission; **VARIANTE_RECONSTITUTIONS_REALISTES.md** guide les scènes photoréalistes, uniquement dans les limites documentées; **VARIANTE_VOX_TRUE_CRIME.md** guide les cartes, chronologies et explications graphiques en collage. Conserver des styles visuels distincts et signaler clairement les reconstitutions.
+
+Pour le true crime réel, remplacer les twists et dialogues inventés par la progression vérifiée de l’enquête. Ne jamais fabriquer une réplique, un aveu, une action ou un détail pour intensifier le récit. Si un élément visuel est inconnu, l’omettre ou le montrer de manière non identifiable et l’expliquer en narration. Le format vertical reste un teaser autonome, uniquement si l’utilisateur le demande.
