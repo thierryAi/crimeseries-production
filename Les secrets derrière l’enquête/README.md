@@ -27,3 +27,16 @@ Concevoir un épisode immersif avec présentateur, générique original, narrati
 - Identifier clairement toute reconstitution ou illustration générée.
 
 Ce playbook guide une production assistée par IA. Les sources et le montage doivent être vérifiés avant publication.
+
+
+## Deux méthodes qui se complètent
+
+Ce dossier combine deux approches dans un même épisode. Le prompt maître fixe le traitement journalistique de l’affaire : sources, chronologie, enquête, reconstitutions et statut judiciaire. Le module visuel adapte au true crime le collage animé explicatif de [VOX-Style Documentary Video Workflow](https://github.com/ai-playbooks/vox-style-documentary).
+
+Par défaut, le présentateur et les reconstitutions gardent une apparence documentaire photoréaliste; le collage papier sert aux cartes, chronologies, transitions et analyses graphiques. Les preuves et archives authentiques restent distinctes des illustrations.
+
+### Fichiers du workflow combiné
+
+- [PROMPT_MAITRE.md](PROMPT_MAITRE.md) — cadre éditorial et production complète de l’émission.
+- [VARIANTE_VOX_TRUE_CRIME.md](VARIANTE_VOX_TRUE_CRIME.md) — adaptation visuelle du collage animé, synchronisation et gabarits de scènes explicatives.
+- [README.md](README.md) — guide de prise en main.
