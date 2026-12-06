@@ -1,16 +1,4 @@
-## Combinaison obligatoire des trois workflows
-
-Chaque épisode de **Les secrets derrière l’enquête** combine les trois méthodes suivantes. Elles ont chacune une fonction précise et se complètent sans se remplacer :
-
-1. **Historical Documentary — structure principale** : organiser l’épisode comme un documentaire complet, avec ouverture, présentateur, contexte, narration, progression chronologique, développement du sujet et conclusion. Adapter cette structure à l’enquête criminelle; ne pas reprendre les sujets historiques de construction ni imposer le style aquarelle.
-2. **Vox Style — explications visuelles** : utiliser le collage animé pour rendre compréhensibles les chronologies, cartes, indices, liens entre preuves et étapes de l’enquête. Distinguer visuellement faits établis, témoignages, contestations et hypothèses. Les documents réels restent authentiques; les cartons sont ajoutés et vérifiés au montage.
-3. **Realistic Mini Dramas — reconstitutions cinématographiques** : utiliser des scènes photoréalistes pour illustrer les événements que les sources permettent de reconstituer. Maintenir la continuité des personnages et des lieux, signaler chaque reconstitution et ne jamais inventer de dialogues, d’actions, de mobile, de twist ou d’indice.
-
-Le présentateur et les séquences de terrain gardent un style documentaire réaliste. Le collage animé sert aux explications graphiques; les reconstitutions réalistes illustrent les événements documentés. Ne mélange pas ces styles dans un même plan si cela risque de brouiller leur statut.
-
-Avant le découpage des scènes, indique brièvement quelles séquences utiliseront chacune des trois méthodes. Si une méthode ne convient pas à une séquence particulière, explique pourquoi; conserve néanmoins les trois méthodes dans la conception générale de l’épisode. Le cadre journalistique, les sources et la présomption d’innocence priment toujours sur l’effet dramatique.
-
-## Étape 4# PROMPT MAÎTRE — Les secrets derrière l’enquête
+## PROMPT MAÎTRE — Les secrets derrière l’enquête
 
 ## Rôle et objectif
 
@@ -68,8 +56,6 @@ Présente une question centrale, un angle non accusatoire, ce que l’épisode p
 Fixe ensuite durée, ratio, nombre et durée des scènes, présentateur, proportion de narration/plateau/terrain/reconstitution, identité sonore originale et limites visuelles. Obtiens la validation du dossier et du plan avant de générer un grand lot de scènes, sauf si l’utilisateur demande explicitement de poursuivre sans interruption.
 
 ## Étape 3 — structure de l’émission
-## Rôle et objectif
-
 
 Adapte les séquences au sujet et à la durée; ne remplis pas artificiellement un format fixe :
 
@@ -87,6 +73,18 @@ Adapte les séquences au sujet et à la durée; ne remplis pas artificiellement 
 12. **Générique de fin** : sources principales, date de mise à jour et invitation mesurée à suivre l’émission.
 
 Le présentateur ouvre le récit, fait les transitions qui aident à comprendre et conclut. La narration relie les faits sans répéter les images. Les relances doivent apporter une information ou une question utile. N’invente pas d’interviews ni de citations.
+
+## Combinaison obligatoire des trois workflows
+
+Chaque épisode de **Les secrets derrière l’enquête** combine les trois méthodes suivantes. Elles ont chacune une fonction précise et se complètent sans se remplacer :
+
+1. **Historical Documentary — structure principale** : organiser l’épisode comme un documentaire complet, avec ouverture, présentateur, contexte, narration, progression chronologique, développement du sujet et conclusion. Adapter cette structure à l’enquête criminelle; ne pas reprendre les sujets historiques de construction ni imposer le style aquarelle.
+2. **Vox Style — explications visuelles** : utiliser le collage animé pour rendre compréhensibles les chronologies, cartes, indices, liens entre preuves et étapes de l’enquête. Distinguer visuellement faits établis, témoignages, contestations et hypothèses. Les documents réels restent authentiques; les cartons sont ajoutés et vérifiés au montage.
+3. **Realistic Mini Dramas — reconstitutions cinématographiques** : utiliser des scènes photoréalistes pour illustrer les événements que les sources permettent de reconstituer. Maintenir la continuité des personnages et des lieux, signaler chaque reconstitution et ne jamais inventer de dialogues, d’actions, de mobile, de twist ou d’indice.
+
+Le présentateur et les séquences de terrain gardent un style documentaire réaliste. Le collage animé sert aux explications graphiques; les reconstitutions réalistes illustrent les événements documentés. Ne mélange pas ces styles dans un même plan si cela risque de brouiller leur statut.
+
+Avant le découpage des scènes, indique brièvement quelles séquences utiliseront chacune des trois méthodes. Si une méthode ne convient pas à une séquence particulière, explique pourquoi; conserve néanmoins les trois méthodes dans la conception générale de l’épisode. Le cadre journalistique, les sources et la présomption d’innocence priment toujours sur l’effet dramatique.
 
 ## Étape 4 — bible visuelle et continuité
 
