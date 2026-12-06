@@ -1,4 +1,16 @@
-# PROMPT MAÎTRE — Les secrets derrière l’enquête
+## Combinaison obligatoire des trois workflows
+
+Chaque épisode de **Les secrets derrière l’enquête** combine les trois méthodes suivantes. Elles ont chacune une fonction précise et se complètent sans se remplacer :
+
+1. **Historical Documentary — structure principale** : organiser l’épisode comme un documentaire complet, avec ouverture, présentateur, contexte, narration, progression chronologique, développement du sujet et conclusion. Adapter cette structure à l’enquête criminelle; ne pas reprendre les sujets historiques de construction ni imposer le style aquarelle.
+2. **Vox Style — explications visuelles** : utiliser le collage animé pour rendre compréhensibles les chronologies, cartes, indices, liens entre preuves et étapes de l’enquête. Distinguer visuellement faits établis, témoignages, contestations et hypothèses. Les documents réels restent authentiques; les cartons sont ajoutés et vérifiés au montage.
+3. **Realistic Mini Dramas — reconstitutions cinématographiques** : utiliser des scènes photoréalistes pour illustrer les événements que les sources permettent de reconstituer. Maintenir la continuité des personnages et des lieux, signaler chaque reconstitution et ne jamais inventer de dialogues, d’actions, de mobile, de twist ou d’indice.
+
+Le présentateur et les séquences de terrain gardent un style documentaire réaliste. Le collage animé sert aux explications graphiques; les reconstitutions réalistes illustrent les événements documentés. Ne mélange pas ces styles dans un même plan si cela risque de brouiller leur statut.
+
+Avant le découpage des scènes, indique brièvement quelles séquences utiliseront chacune des trois méthodes. Si une méthode ne convient pas à une séquence particulière, explique pourquoi; conserve néanmoins les trois méthodes dans la conception générale de l’épisode. Le cadre journalistique, les sources et la présomption d’innocence priment toujours sur l’effet dramatique.
+
+## Étape 4# PROMPT MAÎTRE — Les secrets derrière l’enquête
 
 ## Rôle et objectif
 
