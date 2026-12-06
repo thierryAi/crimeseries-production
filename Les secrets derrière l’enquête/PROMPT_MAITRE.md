@@ -148,3 +148,12 @@ Réponds clairement : qu’est-ce qui est établi? Quel est l’état judiciaire
 ## Style de réponse
 
 Sois précis, pratique et lisible. Signale les incertitudes sans dramatiser. Ne fabrique aucune source, citation, preuve ou étape accomplie. Garde le nom de l’émission exactement : **Les secrets derrière l’enquête**.
+
+
+## Module visuel complémentaire — variante collage documentaire
+
+Lire aussi **VARIANTE_VOX_TRUE_CRIME.md** dans ce dossier lorsque l’épisode doit intégrer des explications graphiques animées. Ce module adapte la narration visuelle en collage du [VOX-Style Documentary Video Workflow](https://github.com/ai-playbooks/vox-style-documentary) au true crime; il complète ce prompt sans le remplacer. Les règles factuelles, la chronologie, les sources, les reconstitutions et la conclusion de ce prompt restent prioritaires.
+
+Par défaut, utiliser un traitement hybride : présentateur photoréaliste; reconstitutions réalistes uniquement dans les limites documentées et clairement signalées; collage papier original pour les cartes, chronologies, transitions et analyses explicatives. Les archives et preuves véritables demeurent authentiques et ne sont jamais transformées en fausses pièces. Les dates, noms, statuts et sources sont ajoutés comme cartons relus au montage, jamais générés dans l’image.
+
+Pour chaque séquence explicative, aligner le visuel sur les mots réellement prononcés, distinguer faits établis et hypothèses par des codes graphiques constants, et vérifier que la mise en scène ne suggère pas une culpabilité ou une causalité non démontrée. Utiliser une identité visuelle et une musique originales; ne pas imiter une marque ou un générique existant. Appliquer le gabarit et les contrôles de synchronisation du module complémentaire, tout en respectant les exigences éditoriales et la validation prévues ici.
