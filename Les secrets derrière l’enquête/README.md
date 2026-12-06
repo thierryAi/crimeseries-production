@@ -40,3 +40,14 @@ Par défaut, le présentateur et les reconstitutions gardent une apparence docum
 - [PROMPT_MAITRE.md](PROMPT_MAITRE.md) — cadre éditorial et production complète de l’émission.
 - [VARIANTE_VOX_TRUE_CRIME.md](VARIANTE_VOX_TRUE_CRIME.md) — adaptation visuelle du collage animé, synchronisation et gabarits de scènes explicatives.
 - [README.md](README.md) — guide de prise en main.
+
+
+Une troisième méthode complète le dossier : les reconstitutions photoréalistes, adaptées du workflow Realistic Mini Dramas. Elles servent uniquement à illustrer des faits documentés, avec continuité des personnages et lieux; elles ne créent ni dialogues, ni rebondissements, ni culpabilité. Le format principal reste l’émission longue; le vertical est réservé à un teaser si demandé.
+
+### Les trois méthodes
+
+1. **PROMPT_MAITRE.md** — rigueur journalistique et structure de l’émission.
+2. **VARIANTE_RECONSTITUTIONS_REALISTES.md** — scènes de reconstitution photoréalistes et continuité.
+3. **VARIANTE_VOX_TRUE_CRIME.md** — collage animé pour chronologies, cartes et analyses visuelles.
+
+Les méthodes se combinent selon l’épisode, chacune gardant sa fonction visuelle. Référence : [Realistic Mini Dramas Workflow](https://github.com/ai-playbooks/realistic-mini-dramas).
