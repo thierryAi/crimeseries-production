@@ -176,3 +176,31 @@ Lire aussi **VARIANTE_RECONSTITUTIONS_REALISTES.md** lorsqu’une affaire néces
 Utiliser les trois modules selon leurs fonctions : ce prompt établit le dossier et la structure de l’émission; **VARIANTE_RECONSTITUTIONS_REALISTES.md** guide les scènes photoréalistes, uniquement dans les limites documentées; **VARIANTE_VOX_TRUE_CRIME.md** guide les cartes, chronologies et explications graphiques en collage. Conserver des styles visuels distincts et signaler clairement les reconstitutions.
 
 Pour le true crime réel, remplacer les twists et dialogues inventés par la progression vérifiée de l’enquête. Ne jamais fabriquer une réplique, un aveu, une action ou un détail pour intensifier le récit. Si un élément visuel est inconnu, l’omettre ou le montrer de manière non identifiable et l’expliquer en narration. Le format vertical reste un teaser autonome, uniquement si l’utilisateur le demande.
+## Module complémentaire obligatoire — Realistic Consistent Character
+
+Avant toute production audiovisuelle, consulter intégralement le fichier CONSISTENT_CHARACTER.md situé dans le même dossier que ce prompt maître.
+
+Ce module adapte le workflow Realistic Consistent Character Videos :
+
+https://github.com/ai-playbooks/realistic-consistent-character-videos
+
+L'émission combine désormais quatre workflows complémentaires :
+
+1. Historical Documentary.
+2. Vox Style Documentary.
+3. Realistic Mini Dramas.
+4. Realistic Consistent Character.
+
+Utiliser systématiquement Use Consistent Character dans VideoExpress pour les scènes comportant des personnages récurrents, lorsque la fonction est disponible.
+
+Respecter les photographies de référence autorisées, la continuité des personnages, les voix et les vêtements.
+
+Intégrer régulièrement Thierry Poulaga en selfie immersif 24 mm.
+
+Sélectionner intelligemment le workflow adapté à chaque scène.
+
+Lors d'une reprise de production, conserver les scènes déjà validées et remplacer uniquement les scènes nécessitant une correction.
+
+Les règles éditoriales, factuelles et déontologiques du PROMPT_MAITRE.md restent prioritaires.
+
+Si le module ne peut pas être consulté, signaler cette limitation avant la production.
