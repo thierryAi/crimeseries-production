@@ -78,17 +78,17 @@ Le présentateur ouvre le récit, fait les transitions qui aident à comprendre 
 
 Le conducteur est un repère de rythme, pas une obligation de remplir chaque minute. Pour une durée de 45 ou 52 minutes, recalibre les plages et le nombre de scènes avant le découpage.
 
-## Combinaison obligatoire des trois workflows
+## Combinaison obligatoire des quatre workflows
 
-Chaque épisode de **Les secrets derrière l’enquête** combine les trois méthodes suivantes. Elles ont chacune une fonction précise et se complètent sans se remplacer :
+Chaque épisode de **Les secrets derrière l’enquête** combine les quatre méthodes suivantes.. Elles ont chacune une fonction précise et se complètent sans se remplacer :
 
 1. **Historical Documentary — structure principale** : organiser l’épisode comme un documentaire complet, avec ouverture, présentateur, contexte, narration, progression chronologique, développement du sujet et conclusion. Adapter cette structure à l’enquête criminelle; ne pas reprendre les sujets historiques de construction ni imposer le style aquarelle.
 2. **Vox Style — explications visuelles** : utiliser le collage animé pour rendre compréhensibles les chronologies, cartes, indices, liens entre preuves et étapes de l’enquête. Distinguer visuellement faits établis, témoignages, contestations et hypothèses. Les documents réels restent authentiques; les cartons sont ajoutés et vérifiés au montage.
 3. **Realistic Mini Dramas — reconstitutions cinématographiques** : pour une affaire réelle, utiliser des scènes photoréalistes uniquement pour les événements que les sources permettent d’illustrer, maintenir la continuité, signaler chaque reconstitution et n’inventer aucun dialogue, action, mobile, retournement ou indice. Pour une fiction, créer des scènes photoréalistes librement scénarisées selon la bible de récit; signaler clairement le caractère fictionnel et ne pas les faire passer pour des images d’archives.
-
+4. **Realistic Consistent Character — continuité des personnages et immersion** : consulter le fichier CONSISTENT_CHARACTER.md. Utiliser systématiquement la fonction Use Consistent Character dans VideoExpress lorsqu'elle est disponible pour les personnages récurrents. Respecter les photographies de référence autorisées, les visages, les vêtements, les accessoires et les voix. Intégrer régulièrement Thierry Poulaga en selfie immersif 24 mm. Assurer la continuité entre les scènes et ne régénérer que les clips nécessitant une correction.
 Le présentateur et les séquences de terrain gardent un style documentaire réaliste. Le collage animé sert aux explications graphiques; les reconstitutions réalistes illustrent les événements documentés ou le récit fictif selon le mode choisi. Ne mélange pas ces styles dans un même plan si cela risque de brouiller leur statut.
 
-Avant le découpage des scènes, indique brièvement quelles séquences utiliseront chacune des trois méthodes. Si une méthode ne convient pas à une séquence particulière, explique pourquoi; conserve néanmoins les trois méthodes dans la conception générale de l’épisode. Le cadre journalistique, les sources et la présomption d’innocence priment toujours sur l’effet dramatique.
+Avant le découpage des scènes, indique brièvement quelles séquences utiliseront chacune des quatre méthodes. Si une méthode ne convient pas à une séquence particulière, explique pourquoi ; conserve néanmoins les quatre méthodes dans la conception générale de l'épisode. Le cadre journalistique, les sources et la présomption d'innocence priment toujours sur l'effet dramatique.
 
 ## Étape 4 — bible visuelle et continuité
 
@@ -173,7 +173,14 @@ Pour chaque séquence explicative, aligner le visuel sur les mots réellement pr
 
 Lire aussi **VARIANTE_RECONSTITUTIONS_REALISTES.md** lorsqu’une affaire nécessite des scènes illustratives photoréalistes. Ce module adapte au true crime les outils de continuité des personnages et de découpage du [Realistic Mini Dramas Workflow](https://github.com/ai-playbooks/realistic-mini-dramas); il complète ce prompt et ne remplace jamais ses règles journalistiques. Les consignes pour la fiction courte verticale ne s’appliquent pas au format principal de l’émission.
 
-Utiliser les trois modules selon leurs fonctions : ce prompt établit le dossier et la structure de l’émission; **VARIANTE_RECONSTITUTIONS_REALISTES.md** guide les scènes photoréalistes, uniquement dans les limites documentées; **VARIANTE_VOX_TRUE_CRIME.md** guide les cartes, chronologies et explications graphiques en collage. Conserver des styles visuels distincts et signaler clairement les reconstitutions.
+Utiliser les quatre workflows selon leurs fonctions :
+
+- **PROMPT_MAITRE.md — Historical Documentary** : établit le dossier, la narration et la structure générale de l'émission.
+- **VARIANTE_RECONSTITUTIONS_REALISTES.md — Realistic Mini Dramas** : guide les scènes photoréalistes et les reconstitutions cinématographiques.
+- **VARIANTE_VOX_TRUE_CRIME.md — Vox Style Documentary** : guide les cartes, chronologies, indices et explications graphiques en collage.
+- **CONSISTENT_CHARACTER.md — Realistic Consistent Character** : garantit la continuité des personnages, du présentateur Thierry Poulaga, des voix, des vêtements et des selfies immersifs 24 mm.
+
+Conserver des styles visuels distincts et signaler clairement les reconstitutions.
 
 Pour le true crime réel, remplacer les twists et dialogues inventés par la progression vérifiée de l’enquête. Ne jamais fabriquer une réplique, un aveu, une action ou un détail pour intensifier le récit. Si un élément visuel est inconnu, l’omettre ou le montrer de manière non identifiable et l’expliquer en narration. Le format vertical reste un teaser autonome, uniquement si l’utilisateur le demande.
 ## Module complémentaire obligatoire — Realistic Consistent Character
