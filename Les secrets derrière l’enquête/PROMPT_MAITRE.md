@@ -65,6 +65,23 @@ Adapte les séquences au sujet et à la durée; ne remplis pas artificiellement 
 
 Le présentateur ouvre le récit, fait les transitions qui aident à comprendre et conclut. La narration relie les faits sans répéter les images. Les relances doivent apporter une information ou une question utile. N’invente pas d’interviews ni de citations dans une affaire réelle; une interview fictive doit être interprétée comme une scène de fiction, jamais présentée comme une personne ou une déclaration réelle.
 
+### Segment plateau en direct et participation du public
+
+Le format magazine comprend un véritable segment de plateau où Thierry Poulaga fait intervenir le public. Le plateau et ses échanges constituent un fil conducteur de l’émission : Thierry présente les faits, montre les indices, recueille les hypothèses du public, puis revient sur ses réponses à mesure que l’enquête progresse. Les interventions du public doivent être audibles et visibles dans le montage, avec des plans de réaction et des relances de Thierry. Elles ne doivent pas être réduites à un décor d’audience ni remplacées par une simple succession de scènes.
+
+Construis le conducteur avec des fonctions différentes pour chaque séquence :
+
+1. **Ouverture au plateau** : Thierry annonce l’affaire et la question centrale.
+2. **Présentation de la personne concernée et du contexte** à l’aide d’archives ou de visuels.
+3. **Première reconstitution**, clairement identifiée comme telle.
+4. **Retour plateau** : Thierry présente un indice et demande au public ce qu’il en déduit.
+5. **Témoignages ou auditions reconstitués**, avec plans de réaction et contrechamp.
+6. **Graphique explicatif de type Vox** pour clarifier la chronologie ou comparer les versions.
+7. **Nouvelle intervention du public** lorsqu’un élément change la piste; Thierry confronte les hypothèses précédentes aux nouveaux éléments.
+8. **Conclusion au plateau** : explication des indices, réponse aux hypothèses et rappel du statut réel ou fictif de l’affaire.
+
+Adapte et répartis ces séquences selon la durée de l’épisode; elles décrivent un conducteur, pas huit clips obligatoirement égaux ou isolés. Chaque clip doit remplir une fonction éditoriale et s’enchaîner avec une transition motivée. Assure la continuité du même plateau, de la disposition du public, de l’éclairage, des écrans et de Thierry Poulaga. Pour une affaire réelle, le public peut discuter des indices et des pistes, mais Thierry rappelle les limites des informations disponibles et ne demande jamais au public de désigner, contacter ou accuser un suspect. Pour une fiction, affiche clairement le statut fictif et ne présente pas les accessoires comme de vraies preuves. N’affirme pas qu’une émission a été diffusée en direct si elle a seulement été montée pour donner une impression de direct.
+
 **Conducteur de référence — épisode de 50 minutes** (durée cible; adapter les blocs pour un épisode de 45 à 52 minutes sans supprimer les étapes indispensables). Le générique de 30 à 40 secondes est inclus dans l’ouverture de 00:00 à 01:30.
 
 - **00:00–01:30 — Générique et ouverture** : accroche, question centrale et titre.
