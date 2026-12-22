@@ -51,3 +51,6 @@ Une troisième méthode complète le dossier : les reconstitutions photoréalist
 3. **VARIANTE_VOX_TRUE_CRIME.md** — collage animé pour chronologies, cartes et analyses visuelles.
 
 Les méthodes se combinent selon l’épisode, chacune gardant sa fonction visuelle. Référence : [Realistic Mini Dramas Workflow](https://github.com/ai-playbooks/realistic-mini-dramas).
+
+## Mise à jour de navigation — architecture studio 5.0
+La section historique « trois méthodes » décrit l'ancienne configuration. Le socle actuel comprend quatre méthodes : Historical Documentary, Vox Style, Realistic Mini Dramas ([fichier situé dans le sous-dossier](Les%20secrets%20derri%C3%A8re%20l%E2%80%99enqu%C3%AAte/VARIANTE_RECONSTITUTIONS_REALISTES.md)) et [Realistic Consistent Character](CONSISTENT_CHARACTER.md). Les modules optionnels complémentaires sont [Dialogue et voix](../WORKFLOWS/DIALOGUE_VOICE.md) et [Archives documentaire](../WORKFLOWS/ARCHIVES_DOCUMENTAIRE.md). Point d'entrée commun : [PROMPT_MAITRE_STUDIO.md](../PROMPT_MAITRE_STUDIO.md). Les fichiers, scènes et validations historiques sont conservés.

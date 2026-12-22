@@ -18,3 +18,6 @@ Playbooks francophones pour produire avec VideoExpress et l’inspecteur Thierry
 Le dépôt conserve les deux variantes : le playbook d’origine reste consacré à la fiction; la nouvelle version apporte un format d’émission documentaire. Ne placer dans GitHub ni photos privées, ni identifiants, ni secrets.
 
 Les coûts de génération dépendent du compte et de VideoExpress. Autoriser les dépenses seulement dans les limites choisies pour le projet.
+
+## Entrée commune Studio Thierry Poulaga — proposition 5.0
+Pour un nouveau projet multi-outils, commencer par [PROMPT_MAITRE_STUDIO.md](PROMPT_MAITRE_STUDIO.md). Les playbooks historiques ci-dessus restent les références spécialisées. Le module [Dialogue et voix](WORKFLOWS/DIALOGUE_VOICE.md) fixe la continuité sonore ; le module [Archives documentaire](WORKFLOWS/ARCHIVES_DOCUMENTAIRE.md) ajoute la recherche, les cartons et la production de capsules avec Videosly. La disponibilité des logiciels et le budget sont vérifiés avant génération.

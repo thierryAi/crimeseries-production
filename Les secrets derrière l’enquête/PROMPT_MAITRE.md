@@ -228,3 +228,6 @@ Lors d'une reprise de production, conserver les scènes déjà validées et remp
 Les règles éditoriales, factuelles et déontologiques du PROMPT_MAITRE.md restent prioritaires.
 
 Si le module ne peut pas être consulté, signaler cette limitation avant la production.
+
+## Extension Studio Thierry Poulaga — modules 5 et 6
+Les quatre workflows obligatoires décrits ci-dessus restent le socle de l'émission. Pour les projets multi-outils, consulter [le prompt maître du studio](../PROMPT_MAITRE_STUDIO.md). Appliquer [Dialogue et continuité vocale](../WORKFLOWS/DIALOGUE_VOICE.md) pour les voix et interventions ; appliquer [Archives documentaire](../WORKFLOWS/ARCHIVES_DOCUMENTAIRE.md) pour les séquences factuelles, archives authentiques, cartons et capsules Videosly, selon disponibilité et validation. Le module de reconstitutions se trouve actuellement dans [ce sous-dossier](Les%20secrets%20derri%C3%A8re%20l%E2%80%99enqu%C3%AAte/VARIANTE_RECONSTITUTIONS_REALISTES.md). Ne pas déplacer de fichier. Ne pas confondre images générées avec pièces ou archives authentiques. Les règles historiques du présent prompt et la participation effective du public restent prioritaires pour le magazine.
