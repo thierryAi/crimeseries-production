@@ -24,3 +24,6 @@ Mode de production : [préparation des prompts / production VideoExpress]
 Budget maximal :
 
 GO PRODUCTION
+
+## Démarrage multi-outils
+Pour un projet de série, émission ou documentaire, utiliser https://raw.githubusercontent.com/thierryAi/crimeseries-production/main/PROMPT_MAITRE_STUDIO.md comme point d'entrée ; préciser mode, durée, outils accessibles, budget, voix et sources si réel. Les réglages de la fiction ci-dessus restent propres au playbook fiction. Ne générer qu'après autorisation explicite.
