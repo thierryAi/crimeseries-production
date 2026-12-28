@@ -1,4 +1,4 @@
-# CrimeSeries Production 4.1
+# CrimeSeries Production — Studio Thierry Poulaga
 
 Playbooks francophones pour produire avec VideoExpress et l’inspecteur Thierry Poulaga.
 
@@ -21,3 +21,6 @@ Les coûts de génération dépendent du compte et de VideoExpress. Autoriser le
 
 ## Entrée commune Studio Thierry Poulaga — proposition 5.0
 Pour un nouveau projet multi-outils, commencer par [PROMPT_MAITRE_STUDIO.md](PROMPT_MAITRE_STUDIO.md). Les playbooks historiques ci-dessus restent les références spécialisées. Le module [Dialogue et voix](WORKFLOWS/DIALOGUE_VOICE.md) fixe la continuité sonore ; le module [Archives documentaire](WORKFLOWS/ARCHIVES_DOCUMENTAIRE.md) ajoute la recherche, les cartons et la production de capsules avec Videosly. La disponibilité des logiciels et le budget sont vérifiés avant génération.
+
+## Proposition 6.0 — automatisation YouTube (brouillon)
+Pour démarrer : [Guide 6.0](automation/README.md), [workflow maître](automation/WORKFLOW.md), [audit des outils](automation/AUDIT.md). Les six méthodes 5.0 restent intactes. Le mode gratuit prépare et assemble les médias locaux validés, sans API payante et sans publication automatique. Dans Codex, demander `$crimeseries-youtube` ; dans ChatGPT, fournir le workflow et le prompt maître Studio.

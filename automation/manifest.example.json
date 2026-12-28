@@ -1,0 +1,21 @@
+{
+  "title": "Pilote fictif — Le dossier oublié",
+  "mode": "fiction",
+  "budget_eur": 0,
+  "scenes": [
+    {
+      "id": "S001",
+      "file": "clips/S001.mp4",
+      "approved": true,
+      "rights_confirmed": true,
+      "chapter": "Ouverture"
+    },
+    {
+      "id": "S002",
+      "file": "clips/S002.mp4",
+      "approved": true,
+      "rights_confirmed": true,
+      "chapter": "Le dossier"
+    }
+  ]
+}
